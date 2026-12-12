@@ -1,0 +1,44 @@
+/* General */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+}
+
+/* Header */
+
+.wp-block-site-title a {
+    color: #5c3a27;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Navigation */
+
+.wp-block-navigation a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.wp-block-navigation a:hover {
+    color: #c58b55;
+}
+
+/* Buttons */
+
+.wp-block-button__link {
+    transition: background-color 0.2s ease;
+}
+
+.wp-block-button__link:hover {
+    background-color: #c58b55;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 60px;
+}

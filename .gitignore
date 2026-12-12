@@ -1,0 +1,16 @@
+# Ignore WordPress installation
+/*
+
+# Keep project files
+!.gitignore
+!README.md
+
+# Keep DDEV configuration
+!.ddev/
+!.ddev/config.yaml
+
+# Keep custom WordPress theme
+!wp-content/
+!wp-content/themes/
+!wp-content/themes/coffee-house/
+!wp-content/themes/coffee-house/**

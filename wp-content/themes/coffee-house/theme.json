@@ -1,0 +1,77 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "palette": [
+        {
+          "name": "Coffee",
+          "slug": "coffee",
+          "color": "#5C3A27"
+        },
+        {
+          "name": "Dark",
+          "slug": "dark",
+          "color": "#251A14"
+        },
+        {
+          "name": "Cream",
+          "slug": "cream",
+          "color": "#F7F1E8"
+        },
+        {
+          "name": "Caramel",
+          "slug": "caramel",
+          "color": "#C58B55"
+        },
+        {
+          "name": "White",
+          "slug": "white",
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "name": "System",
+          "slug": "system",
+          "fontFamily": "Arial, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#F7F1E8",
+      "text": "#251A14"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--system)",
+      "fontSize": "16px",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#5C3A27"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "#5C3A27",
+          "text": "#FFFFFF"
+        },
+        "border": {
+          "radius": "8px"
+        }
+      }
+    }
+  }
+}
