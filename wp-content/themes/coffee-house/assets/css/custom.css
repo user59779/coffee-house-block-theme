@@ -1,4 +1,6 @@
-/* General */
+/* =========================================
+   GLOBAL
+========================================= */
 
 html {
     scroll-behavior: smooth;
@@ -8,15 +10,11 @@ body {
     margin: 0;
 }
 
-/* Header */
-
 .wp-block-site-title a {
     color: #5c3a27;
     text-decoration: none;
     font-weight: 700;
 }
-
-/* Navigation */
 
 .wp-block-navigation a {
     text-decoration: none;
@@ -27,18 +25,2217 @@ body {
     color: #c58b55;
 }
 
-/* Buttons */
-
 .wp-block-button__link {
-    transition: background-color 0.2s ease;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
 }
 
 .wp-block-button__link:hover {
     background-color: #c58b55;
+    color: #251a14;
+    transform: translateY(-2px);
 }
 
-/* Footer */
-
 footer {
-    margin-top: 60px;
+    margin-top: 0;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.coffee-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.coffee-hero .wp-block-cover__inner-container {
+    width: 100%;
+}
+
+.coffee-hero-content {
+    max-width: 700px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.coffee-hero h1 {
+    max-width: 650px;
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.coffee-section {
+    box-sizing: border-box;
+}
+
+.coffee-section h2 {
+    color: #251a14;
+    font-weight: 700;
+}
+
+.coffee-section p {
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FAVORITE DRINKS
+========================================= */
+
+.coffee-drink-card {
+    height: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 5px 25px rgb(37 26 20 / 5%);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.coffee-drink-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgb(37 26 20 / 12%);
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.coffee-about-image {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.coffee-about-image img {
+    border-radius: 12px;
+}
+
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.coffee-benefits h3 {
+    color: #5c3a27;
+    font-size: 22px;
+}
+
+
+/* =========================================
+   VISIT SECTION
+========================================= */
+
+.coffee-visit-section h2 {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer a {
+    color: #f7f1e8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: #c58b55;
+}
+
+footer .wp-block-site-title a {
+    color: #ffffff;
+}
+
+footer ul {
+    padding-left: 20px;
+}
+
+footer li {
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 781px) {
+
+    .coffee-hero {
+        min-height: 520px !important;
+    }
+
+    .coffee-hero-content {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .coffee-hero h1 {
+        font-size: 42px !important;
+    }
+
+    .coffee-section {
+        padding-top: 65px !important;
+        padding-bottom: 65px !important;
+    }
+
+    .coffee-section h2 {
+        font-size: 34px !important;
+    }
+
+    .coffee-about-image {
+        min-height: 350px !important;
+    }
+
+    .coffee-drink-card {
+        margin-bottom: 15px;
+    }
+
+    .coffee-visit-section h2 {
+        font-size: 34px !important;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .coffee-hero {
+        min-height: 480px !important;
+    }
+
+    .coffee-hero h1 {
+        font-size: 34px !important;
+    }
+
+    .coffee-hero p {
+        font-size: 16px !important;
+    }
+
+    .coffee-section h2 {
+        font-size: 29px !important;
+    }
+
+    .coffee-visit-section h2 {
+        font-size: 29px !important;
+    }
+
+}
+/* Drink archive */
+
+.drink-archive {
+    padding-bottom: 80px;
+}
+
+.drink-card {
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.drink-card .wp-block-post-featured-image {
+    margin-bottom: 0;
+}
+
+.drink-card .wp-block-post-featured-image img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.drink-card .wp-block-post-title a {
+    color: #251a14;
+    text-decoration: none;
+}
+
+.drink-card .wp-block-post-title a:hover {
+    color: #c58b55;
+}
+
+
+/* Drink details */
+
+.coffee-house-drink-details {
+    margin-top: 20px;
+    padding: 16px 20px;
+    background-color: #f7f1e8;
+    border-radius: 8px;
+}
+
+.coffee-house-drink-details p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.coffee-house-drink-details__price {
+    font-size: 20px !important;
+    color: #5c3a27;
+}
+
+.coffee-house-drink-details__price strong {
+    font-size: 15px;
+}
+
+
+/* Single drink */
+
+.single-drink {
+    min-height: 500px;
+}
+
+.single-drink .wp-block-post-featured-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.single-drink .wp-block-post-title {
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 781px) {
+    .drink-archive .wp-block-post-template.is-layout-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .single-drink .wp-block-columns {
+        flex-direction: column;
+    }
+
+    .single-drink .wp-block-column {
+        flex-basis: 100% !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .drink-archive .wp-block-post-template.is-layout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .drink-card .wp-block-post-featured-image img {
+        height: 230px;
+    }
+}
+
+/* Drink filters */
+
+.coffee-house-drink-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 0 auto 40px;
+    padding: 20px 0;
+    max-width: 1200px;
+}
+
+.coffee-house-drink-filters__categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.coffee-house-drink-filters__categories a {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #e8ded2;
+    border-radius: 30px;
+    color: #5c3a27;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.coffee-house-drink-filters__categories a:hover,
+.coffee-house-drink-filters__categories a.is-active {
+    background-color: #5c3a27;
+    border-color: #5c3a27;
+    color: #ffffff;
+}
+
+.coffee-house-drink-filters__sort {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.coffee-house-drink-filters__sort label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.coffee-house-drink-filters__sort select {
+    min-height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #e8ded2;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #251a14;
+    font: inherit;
+}
+
+.coffee-house-drink-filters__sort button {
+    min-height: 42px;
+    padding: 8px 18px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #5c3a27;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    transition: background-color 0.2s ease;
+}
+
+.coffee-house-drink-filters__sort button:hover {
+    background-color: #c58b55;
+}
+
+
+/* Responsive drink filters */
+
+@media (max-width: 781px) {
+    .coffee-house-drink-filters {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .coffee-house-drink-filters__sort {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .coffee-house-drink-filters__categories a {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .coffee-house-drink-filters__sort {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .coffee-house-drink-filters__sort select,
+    .coffee-house-drink-filters__sort button {
+        width: 100%;
+    }
+}
+
+/* Drink pagination */
+
+.drink-archive .wp-block-query-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.drink-archive .wp-block-query-pagination a,
+.drink-archive .wp-block-query-pagination-numbers .page-numbers {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 8px 14px;
+    border: 1px solid #e8ded2;
+    border-radius: 8px;
+    color: #5c3a27;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.drink-archive .wp-block-query-pagination a:hover,
+.drink-archive .wp-block-query-pagination-numbers .page-numbers.current {
+    background-color: #5c3a27;
+    border-color: #5c3a27;
+    color: #ffffff;
+}
+
+.drink-archive .wp-block-query-pagination-previous,
+.drink-archive .wp-block-query-pagination-next {
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .drink-archive .wp-block-query-pagination {
+        gap: 6px;
+    }
+
+    .drink-archive .wp-block-query-pagination a,
+    .drink-archive .wp-block-query-pagination-numbers .page-numbers {
+        min-width: 36px;
+        min-height: 36px;
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
+
+/* Drink search */
+
+.coffee-house-drink-filters__search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.coffee-house-drink-filters__search input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    border: 1px solid #d8c5b5;
+    border-radius: 8px;
+    background: #fff;
+    font: inherit;
+}
+
+.coffee-house-drink-filters__search button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #59351f;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.coffee-house-drink-filters__search button:hover {
+    background: #795033;
+}
+
+@media (max-width: 600px) {
+    .coffee-house-drink-filters__search {
+        flex-wrap: wrap;
+    }
+
+    .coffee-house-drink-filters__search label {
+        width: 100%;
+    }
+
+    .coffee-house-drink-filters__search input {
+        width: 100%;
+        flex-basis: 100%;
+    }
+}
+
+/* 404 Page */
+
+.coffee-house-404 {
+    min-height: 600px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.coffee-house-404__code {
+    margin: 0 0 10px;
+    font-size: clamp(100px, 20vw, 180px);
+    line-height: 1;
+    font-weight: 700;
+    color: #75472b;
+}
+
+.coffee-house-404 h2 {
+    margin-bottom: 16px;
+}
+
+.coffee-house-404 p {
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.coffee-house-404__search {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.coffee-house-404__search .wp-block-search__input {
+    border: 1px solid #d8c5b5;
+    border-radius: 8px;
+    padding: 12px 16px;
+}
+
+.coffee-house-404__search .wp-block-search__button,
+.coffee-house-404__button .wp-block-button__link {
+    background-color: #59351f;
+    color: #fff;
+    border-radius: 8px;
+    padding: 12px 24px;
+    text-decoration: none;
+}
+
+.coffee-house-404__search .wp-block-search__button:hover,
+.coffee-house-404__button .wp-block-button__link:hover {
+    background-color: #795033;
+}
+
+@media (max-width: 600px) {
+    .coffee-house-404 {
+        min-height: 450px;
+        padding: 60px 16px;
+    }
+
+    .coffee-house-404__search .wp-block-search__inside-wrapper {
+        flex-wrap: wrap;
+    }
+
+    .coffee-house-404__search .wp-block-search__input {
+        width: 100%;
+    }
+}
+
+/* Search Results Page */
+
+.coffee-house-search-page {
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+
+.coffee-house-search-page > h1 {
+    margin-bottom: 20px;
+}
+
+.coffee-house-search-page > .wp-block-query-title {
+    margin-bottom: 30px;
+}
+
+.coffee-house-search-page > .wp-block-search {
+    max-width: 600px;
+    margin-bottom: 50px;
+}
+
+.coffee-house-search-card {
+    height: 100%;
+    padding: 20px;
+    border: 1px solid #e8ded5;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.coffee-house-search-card .wp-block-post-featured-image {
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.coffee-house-search-card .wp-block-post-featured-image img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.coffee-house-search-card .wp-block-post-title {
+    margin-bottom: 10px;
+}
+
+.coffee-house-search-card .wp-block-post-title a {
+    color: #59351f;
+    text-decoration: none;
+}
+
+.coffee-house-search-card .wp-block-post-title a:hover {
+    color: #95643f;
+}
+
+.coffee-house-search-card .wp-block-post-date {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #888;
+}
+
+.coffee-house-search-card .wp-block-post-excerpt {
+    margin-bottom: 0;
+}
+
+.coffee-house-search-page .wp-block-query-pagination {
+    margin-top: 50px;
+    gap: 15px;
+}
+
+.coffee-house-search-page .wp-block-query-pagination a {
+    color: #59351f;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .coffee-house-search-page {
+        padding-top: 40px;
+        padding-bottom: 50px;
+    }
+
+    .coffee-house-search-card {
+        padding: 14px;
+    }
+
+    .coffee-house-search-card .wp-block-post-featured-image img {
+        height: 200px;
+    }
+}
+
+
+/* =========================================
+   DRINK FILTERS — REFINED DESIGN
+   ========================================= */
+
+/*
+ * The filters are styled as one calm, unified panel.
+ * Existing PHP markup and class names remain unchanged.
+ */
+
+.coffee-house-drink-filters {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 22px;
+    max-width: 1200px;
+    margin: 0 auto 44px;
+    padding: 26px;
+    border: 1px solid #eadfd3;
+    border-radius: 18px;
+    background: #fbf8f4;
+    box-shadow: 0 8px 24px rgb(37 26 20 / 5%);
+    box-sizing: border-box;
+}
+
+.coffee-house-drink-filters__categories {
+    display: flex;
+    align-items: center;
+    align-content: flex-start;
+    flex: 1 1 55%;
+    gap: 9px;
+}
+
+.coffee-house-drink-filters__categories a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 42px;
+    padding: 9px 17px;
+    border: 1px solid #e5d8ca;
+    border-radius: 999px;
+    background: #fff;
+    color: #65452f;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.coffee-house-drink-filters__categories a:hover {
+    border-color: #9a704e;
+    background: #f4ece3;
+    color: #4c2e1d;
+    transform: translateY(-1px);
+}
+
+.coffee-house-drink-filters__categories a.is-active {
+    border-color: #5c3a27;
+    background: #5c3a27;
+    color: #fff;
+    box-shadow: 0 3px 9px rgb(92 58 39 / 18%);
+}
+
+.coffee-house-drink-filters__sort {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    gap: 10px;
+}
+
+.coffee-house-drink-filters__sort label {
+    color: #65452f;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.coffee-house-drink-filters__sort select {
+    min-width: 175px;
+    min-height: 44px;
+    padding: 9px 38px 9px 13px;
+    border: 1px solid #e2d5c8;
+    border-radius: 9px;
+    background-color: #fff;
+    color: #35251c;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.coffee-house-drink-filters__sort button {
+    min-height: 44px;
+    padding: 10px 19px;
+    border: 1px solid #5c3a27;
+    border-radius: 9px;
+    background: #5c3a27;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.coffee-house-drink-filters__sort button:hover {
+    border-color: #795033;
+    background: #795033;
+    transform: translateY(-1px);
+}
+
+/* Search field */
+
+.coffee-house-drink-filters__search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 18px;
+    box-sizing: border-box;
+}
+
+.coffee-house-drink-filters__search label {
+    color: #65452f;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.coffee-house-drink-filters__search input {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 11px 15px;
+    border: 1px solid #e2d5c8;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #35251c;
+    font: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.coffee-house-drink-filters__search input::placeholder {
+    color: #a09286;
+}
+
+.coffee-house-drink-filters__search button {
+    flex: 0 0 auto;
+    min-height: 46px;
+    padding: 11px 22px;
+    border: 1px solid #5c3a27;
+    border-radius: 9px;
+    background: #5c3a27;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.coffee-house-drink-filters__search button:hover {
+    border-color: #795033;
+    background: #795033;
+    transform: translateY(-1px);
+}
+
+/* Consistent keyboard focus */
+
+.coffee-house-drink-filters a:focus-visible,
+.coffee-house-drink-filters button:focus-visible,
+.coffee-house-drink-filters select:focus-visible,
+.coffee-house-drink-filters__search input:focus-visible,
+.coffee-house-drink-filters__search button:focus-visible {
+    outline: 3px solid rgb(197 139 85 / 45%);
+    outline-offset: 3px;
+}
+
+.coffee-house-drink-filters__sort select:focus,
+.coffee-house-drink-filters__search input:focus {
+    border-color: #a9784f;
+    box-shadow: 0 0 0 3px rgb(197 139 85 / 16%);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .coffee-house-drink-filters {
+        flex-direction: column;
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .coffee-house-drink-filters__categories {
+        flex: 1 1 auto;
+    }
+
+    .coffee-house-drink-filters__sort {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .coffee-house-drink-filters {
+        gap: 18px;
+        margin-bottom: 32px;
+        padding: 17px;
+        border-radius: 14px;
+    }
+
+    .coffee-house-drink-filters__categories {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .coffee-house-drink-filters__categories a {
+        width: 100%;
+        min-height: 44px;
+        padding: 9px 10px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .coffee-house-drink-filters__sort {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .coffee-house-drink-filters__sort label {
+        white-space: normal;
+    }
+
+    .coffee-house-drink-filters__sort select,
+    .coffee-house-drink-filters__sort button {
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+        box-sizing: border-box;
+    }
+
+    .coffee-house-drink-filters__search {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 9px;
+        margin-bottom: 16px;
+    }
+
+    .coffee-house-drink-filters__search input,
+    .coffee-house-drink-filters__search button {
+        width: 100%;
+        min-height: 46px;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 360px) {
+    .coffee-house-drink-filters {
+        padding: 13px;
+    }
+
+    .coffee-house-drink-filters__categories a {
+        padding-right: 6px;
+        padding-left: 6px;
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   MOBILE NAVIGATION — COFFEE HOUSE
+========================================= */
+
+@media (max-width: 781px) {
+
+    /* Full-screen mobile navigation overlay */
+    .wp-block-navigation__responsive-container.is-menu-open {
+        position: fixed !important;
+        inset: 0 !important;
+        z-index: 99999 !important;
+
+        display: flex !important;
+        flex-direction: column;
+
+        width: 100% !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+
+        padding: 0 !important;
+        overflow-y: auto;
+
+        background: #faf7f2 !important;
+        color: #29170b !important;
+    }
+
+    /* Navigation content */
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation__responsive-container-content {
+        display: flex !important;
+        flex-direction: column;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+
+        width: 100%;
+        min-height: 100%;
+        box-sizing: border-box;
+
+        padding: 90px 24px 40px !important;
+    }
+
+    /* Close button */
+    .wp-block-navigation__responsive-container-close {
+        position: fixed !important;
+        top: 20px !important;
+        right: 20px !important;
+
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+
+        width: 46px !important;
+        height: 46px !important;
+
+        padding: 0 !important;
+        border: 1px solid #e5d8c9 !important;
+        border-radius: 50% !important;
+
+        background: #ffffff !important;
+        color: #59351f !important;
+
+        z-index: 100001 !important;
+    }
+
+    .wp-block-navigation__responsive-container-close svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    /* Navigation list */
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation__container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+
+        width: 100% !important;
+        gap: 0 !important;
+    }
+
+    /* Navigation items */
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation-item {
+        display: block;
+        width: 100%;
+        border-bottom: 1px solid #e9dfd4;
+    }
+
+    /* Navigation links */
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation-item__content {
+        display: flex;
+        align-items: center;
+
+        width: 100%;
+        min-height: 58px;
+
+        padding: 12px 4px !important;
+
+        color: #412613 !important;
+        font-size: 20px !important;
+        font-weight: 600;
+        text-decoration: none !important;
+
+        transition: color 0.2s ease;
+    }
+
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation-item__content:hover {
+        color: #a66c3e !important;
+    }
+
+    /* Submenu */
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation__submenu-container {
+        width: 100% !important;
+        padding: 0 0 10px 16px !important;
+
+        border: 0 !important;
+        background: transparent !important;
+    }
+
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation__submenu-container
+    .wp-block-navigation-item__content {
+        min-height: 44px;
+        font-size: 16px !important;
+        font-weight: 400;
+    }
+
+    /* Hamburger button */
+    .wp-block-navigation__responsive-container-open {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+
+        width: 46px !important;
+        height: 46px !important;
+
+        padding: 0 !important;
+        border: 1px solid #e5d8c9 !important;
+        border-radius: 50% !important;
+
+        background: #ffffff !important;
+        color: #59351f !important;
+    }
+
+    .wp-block-navigation__responsive-container-open svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    /* Focus accessibility */
+    .wp-block-navigation__responsive-container a:focus-visible,
+    .wp-block-navigation__responsive-container button:focus-visible {
+        outline: 2px solid #a66c3e !important;
+        outline-offset: 4px;
+    }
+}
+
+
+/* Smaller phones */
+@media (max-width: 480px) {
+
+    .wp-block-navigation__responsive-container.is-menu-open
+    .wp-block-navigation__responsive-container-content {
+        padding: 82px 20px 30px !important;
+    }
+
+    .wp-block-navigation__responsive-container-content
+    .wp-block-navigation-item__content {
+        min-height: 54px;
+        font-size: 18px !important;
+    }
+
+    .wp-block-navigation__responsive-container-close {
+        top: 16px !important;
+        right: 16px !important;
+    }
+
+}
+
+/* =========================================
+   DRINK FILTERS — NEW LAYOUT
+========================================= */
+
+.coffee-house-drink-filters {
+    display: block !important;
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+
+    margin: 0 auto 55px !important;
+    padding: 32px !important;
+
+    border: 1px solid #eadfd2;
+    border-radius: 18px;
+
+    background: #fbf8f4;
+
+    box-shadow: 0 8px 30px rgb(55 35 20 / 5%);
+}
+
+/* Header */
+
+.coffee-house-drink-filters__header {
+    margin-bottom: 26px;
+}
+
+.coffee-house-drink-filters__eyebrow {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #a47750;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.coffee-house-drink-filters__header h2 {
+    margin: 0 0 8px !important;
+
+    color: #382317;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.2;
+}
+
+.coffee-house-drink-filters__header p {
+    margin: 0;
+
+    color: #827367;
+    font-size: 15px;
+}
+
+/* Form */
+
+.coffee-house-drink-filters__form {
+    display: block;
+    width: 100%;
+}
+
+/* Search */
+
+.coffee-house-drink-filters__search {
+    display: block !important;
+    width: 100%;
+    margin: 0 0 28px !important;
+}
+
+.coffee-house-drink-filters__search > label {
+    display: block;
+    margin-bottom: 9px;
+
+    color: #493326;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.coffee-house-drink-filters__search-field {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+}
+
+.coffee-house-drink-filters__search-field input {
+    flex: 1;
+    min-width: 0;
+    min-height: 50px;
+    box-sizing: border-box;
+
+    padding: 0 17px;
+
+    border: 1px solid #e4d7c9;
+    border-radius: 9px;
+
+    background: #ffffff;
+    color: #382317;
+
+    font: inherit;
+    font-size: 15px;
+}
+
+.coffee-house-drink-filters__search-field input::placeholder {
+    color: #a99b8e;
+}
+
+.coffee-house-drink-filters__search-field input:focus {
+    outline: none;
+    border-color: #95643f;
+    box-shadow: 0 0 0 3px rgb(149 100 63 / 12%);
+}
+
+.coffee-house-drink-filters__search-field button {
+    min-width: 115px;
+    min-height: 50px;
+
+    padding: 0 24px;
+
+    border: 0;
+    border-radius: 9px;
+
+    background: #59351f;
+    color: #ffffff;
+
+    font: inherit;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.coffee-house-drink-filters__search-field button:hover {
+    background: #795033;
+}
+
+/* Bottom row */
+
+.coffee-house-drink-filters__bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px;
+
+    padding-top: 24px;
+    border-top: 1px solid #eadfd2;
+}
+
+/* Categories */
+
+.coffee-house-drink-filters__categories {
+    display: block !important;
+    flex: 1;
+    min-width: 0;
+}
+
+.coffee-house-drink-filters__label {
+    display: block;
+    margin-bottom: 12px;
+
+    color: #493326;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.coffee-house-drink-filters__category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.coffee-house-drink-filters__category-list a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 39px;
+    box-sizing: border-box;
+
+    padding: 8px 16px;
+
+    border: 1px solid #e3d6c9;
+    border-radius: 30px;
+
+    background: #ffffff;
+    color: #654832;
+
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.coffee-house-drink-filters__category-list a:hover,
+.coffee-house-drink-filters__category-list a.is-active {
+    border-color: #59351f;
+    background: #59351f;
+    color: #ffffff;
+}
+
+/* Sorting */
+
+.coffee-house-drink-filters__sort {
+    display: flex !important;
+    flex: 0 0 auto;
+
+    align-items: center;
+    gap: 9px;
+
+    margin: 0 !important;
+}
+
+.coffee-house-drink-filters__sort label {
+    color: #493326;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.coffee-house-drink-filters__sort select {
+    min-width: 170px;
+    min-height: 42px;
+    box-sizing: border-box;
+
+    padding: 8px 32px 8px 12px;
+
+    border: 1px solid #e3d6c9;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #493326;
+
+    font: inherit;
+    font-size: 13px;
+}
+
+.coffee-house-drink-filters__sort select:focus {
+    outline: none;
+    border-color: #95643f;
+}
+
+.coffee-house-drink-filters__sort button {
+    min-height: 42px;
+    padding: 8px 17px;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: #59351f;
+    color: #ffffff;
+
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.coffee-house-drink-filters__sort button:hover {
+    background: #795033;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .coffee-house-drink-filters {
+        padding: 25px !important;
+    }
+
+    .coffee-house-drink-filters__bottom {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .coffee-house-drink-filters__sort {
+        display: grid !important;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+    }
+
+    .coffee-house-drink-filters__sort select {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .coffee-house-drink-filters {
+        margin-bottom: 40px !important;
+        padding: 21px 17px !important;
+        border-radius: 13px;
+    }
+
+    .coffee-house-drink-filters__header {
+        margin-bottom: 22px;
+    }
+
+    .coffee-house-drink-filters__header h2 {
+        font-size: 27px;
+    }
+
+    .coffee-house-drink-filters__header p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .coffee-house-drink-filters__search {
+        margin-bottom: 23px !important;
+    }
+
+    .coffee-house-drink-filters__search-field {
+        flex-direction: column;
+    }
+
+    .coffee-house-drink-filters__search-field input,
+    .coffee-house-drink-filters__search-field button {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    .coffee-house-drink-filters__bottom {
+        gap: 23px;
+        padding-top: 21px;
+    }
+
+    .coffee-house-drink-filters__category-list {
+        gap: 8px;
+    }
+
+    .coffee-house-drink-filters__category-list a {
+        min-height: 38px;
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .coffee-house-drink-filters__sort {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .coffee-house-drink-filters__sort label {
+        margin-bottom: 2px;
+    }
+
+    .coffee-house-drink-filters__sort select,
+    .coffee-house-drink-filters__sort button {
+        width: 100%;
+        min-height: 48px;
+    }
+
+}
+
+/* Small phones */
+
+@media (max-width: 360px) {
+
+    .coffee-house-drink-filters {
+        padding: 17px 13px !important;
+    }
+
+    .coffee-house-drink-filters__header h2 {
+        font-size: 24px;
+    }
+
+    .coffee-house-drink-filters__category-list a {
+        padding: 7px 11px;
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   DRINK FILTERS — CLEAN DESIGN
+========================================= */
+
+.coffee-house-drink-filters {
+    --filter-brown: #593b2b;
+    --filter-brown-dark: #422a1e;
+    --filter-accent: #c58b55;
+    --filter-border: #e8ded5;
+    --filter-text: #30251f;
+    --filter-muted: #82766d;
+
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 48px;
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 26px;
+
+    background: #faf8f5;
+    border: 1px solid #eee8e1;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 28px rgb(48 37 31 / 5%);
+}
+
+/* Categories */
+
+.coffee-house-drink-filters__categories {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.coffee-house-drink-filters__categories a {
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    padding: 0 19px;
+
+    border: 1px solid var(--filter-border);
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: var(--filter-brown);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.coffee-house-drink-filters__categories a:hover {
+    background: #f2ebe4;
+    border-color: #d6c4b5;
+    color: var(--filter-brown-dark);
+    transform: translateY(-1px);
+}
+
+.coffee-house-drink-filters__categories a.is-active {
+    background: var(--filter-brown);
+    border-color: var(--filter-brown);
+    color: #ffffff;
+}
+
+.coffee-house-drink-filters__categories a.is-active:hover {
+    background: var(--filter-brown-dark);
+    border-color: var(--filter-brown-dark);
+    color: #ffffff;
+}
+
+/* Sorting */
+
+.coffee-house-drink-filters__sort {
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    width: 100%;
+    margin: 0;
+    padding: 20px 0 0;
+
+    border-top: 1px solid var(--filter-border);
+}
+
+.coffee-house-drink-filters__sort label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
+    margin: 0;
+    padding: 0;
+
+    color: var(--filter-muted);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.coffee-house-drink-filters__sort select {
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+
+    width: auto;
+    min-width: 220px;
+    min-height: 46px;
+    margin: 0;
+    padding: 0 42px 0 15px;
+
+    border: 1px solid var(--filter-border);
+    border-radius: 8px;
+
+    background-color: #ffffff;
+    color: var(--filter-text);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: normal;
+
+    cursor: pointer;
+}
+
+.coffee-house-drink-filters__sort select:focus {
+    outline: 2px solid rgb(197 139 85 / 30%);
+    outline-offset: 2px;
+    border-color: var(--filter-accent);
+}
+
+.coffee-house-drink-filters__sort button {
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 100px;
+    min-height: 46px;
+    margin: 0;
+    padding: 0 22px;
+
+    border: 1px solid var(--filter-brown);
+    border-radius: 8px;
+
+    background: var(--filter-brown);
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.coffee-house-drink-filters__sort button:hover {
+    background: var(--filter-brown-dark);
+    border-color: var(--filter-brown-dark);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Search, if present in the filters */
+
+.coffee-house-drink-filters__search {
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    margin: 0;
+}
+
+.coffee-house-drink-filters__search label {
+    margin: 0;
+}
+
+.coffee-house-drink-filters__search input {
+    box-sizing: border-box;
+
+    flex: 1;
+    min-width: 0;
+    min-height: 46px;
+    margin: 0;
+    padding: 0 16px;
+
+    border: 1px solid var(--filter-border);
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: var(--filter-text);
+
+    font-family: inherit;
+    font-size: 14px;
+    line-height: normal;
+}
+
+.coffee-house-drink-filters__search input:focus {
+    outline: 2px solid rgb(197 139 85 / 30%);
+    outline-offset: 2px;
+    border-color: var(--filter-accent);
+}
+
+.coffee-house-drink-filters__search button {
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
+    margin: 0;
+    padding: 0 22px;
+
+    border: 1px solid var(--filter-brown);
+    border-radius: 8px;
+
+    background: var(--filter-brown);
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.coffee-house-drink-filters__search button:hover {
+    background: var(--filter-brown-dark);
+    color: #ffffff;
+}
+
+/* Remove unwanted default margins */
+
+.coffee-house-drink-filters p,
+.coffee-house-drink-filters label {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.coffee-house-drink-filters button,
+.coffee-house-drink-filters select,
+.coffee-house-drink-filters input {
+    font-family: inherit;
+}
+
+/* Tablet */
+
+@media (max-width: 781px) {
+    .coffee-house-drink-filters {
+        padding: 24px;
+        gap: 22px;
+    }
+
+    .coffee-house-drink-filters__categories {
+        gap: 9px;
+    }
+
+    .coffee-house-drink-filters__categories a {
+        padding: 0 16px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .coffee-house-drink-filters {
+        margin-bottom: 32px;
+        padding: 18px;
+        gap: 20px;
+        border-radius: 12px;
+    }
+
+    .coffee-house-drink-filters__categories {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .coffee-house-drink-filters__categories a {
+        width: 100%;
+        min-width: 0;
+        min-height: 44px;
+        padding: 0 8px;
+        white-space: normal;
+    }
+
+    .coffee-house-drink-filters__sort {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-top: 18px;
+    }
+
+    .coffee-house-drink-filters__sort label {
+        justify-content: flex-start;
+        min-height: auto;
+    }
+
+    .coffee-house-drink-filters__sort select,
+    .coffee-house-drink-filters__sort button {
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+    }
+
+    .coffee-house-drink-filters__search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .coffee-house-drink-filters__search input,
+    .coffee-house-drink-filters__search button {
+        width: 100%;
+        min-height: 46px;
+    }
+}
+
+@media (max-width: 360px) {
+    .coffee-house-drink-filters {
+        padding: 14px;
+    }
+
+    .coffee-house-drink-filters__categories a {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   DRINK FILTERS — HORIZONTAL DESKTOP LAYOUT
+========================================= */
+
+@media (min-width: 900px) {
+
+    .coffee-house-drink-filters {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(220px, 1fr) auto;
+        align-items: center;
+        gap: 20px;
+    }
+
+    /* Categories */
+
+    .coffee-house-drink-filters__categories {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .coffee-house-drink-filters__categories a {
+        flex: 0 0 auto;
+        min-height: 42px;
+    }
+
+    /* Search */
+
+    .coffee-house-drink-filters__search {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .coffee-house-drink-filters__search input {
+        flex: 1 1 auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .coffee-house-drink-filters__search button {
+        flex: 0 0 auto;
+        width: auto;
+    }
+
+    /* Sorting */
+
+    .coffee-house-drink-filters__sort {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 8px;
+        width: auto;
+    }
+
+    .coffee-house-drink-filters__sort label {
+        min-height: 44px;
+        white-space: nowrap;
+    }
+
+    .coffee-house-drink-filters__sort select {
+        width: auto;
+        min-width: 160px;
+    }
+
+    .coffee-house-drink-filters__sort button {
+        width: auto;
+        min-width: 80px;
+    }
+}
+/* =========================================
+   CONTACT FORM 7 — COFFEE HOUSE DESIGN
+========================================= */
+
+/* Form wrapper */
+
+.wpcf7 {
+    width: 100%;
+    max-width: 760px;
+    margin: 40px auto;
+}
+
+/* Form layout */
+
+.wpcf7 form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Labels */
+
+.wpcf7 form p {
+    margin: 0;
+}
+
+.wpcf7 form label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    width: 100%;
+    font-weight: 600;
+    color: var(--wp--preset--color--contrast, #29251f);
+}
+
+/* Inputs and textarea */
+
+.wpcf7 input[type="text"],
+.wpcf7 input[type="email"],
+.wpcf7 input[type="tel"],
+.wpcf7 input[type="url"],
+.wpcf7 input[type="number"],
+.wpcf7 textarea,
+.wpcf7 select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #d8d0c5;
+    border-radius: 10px;
+    background: #fff;
+    color: #29251f;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Textarea */
+
+.wpcf7 textarea {
+    min-height: 170px;
+    resize: vertical;
+}
+
+/* Focus */
+
+.wpcf7 input:focus,
+.wpcf7 textarea:focus,
+.wpcf7 select:focus {
+    outline: none;
+    border-color: #9b7048;
+    box-shadow: 0 0 0 3px rgba(155, 112, 72, 0.15);
+}
+
+/* Placeholder */
+
+.wpcf7 input::placeholder,
+.wpcf7 textarea::placeholder {
+    color: #a49a8e;
+}
+
+/* Submit button */
+
+.wpcf7 input[type="submit"] {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 999px;
+    background: #765033;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.wpcf7 input[type="submit"]:hover {
+    background: #563921;
+    transform: translateY(-2px);
+}
+
+.wpcf7 input[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Validation errors */
+
+.wpcf7-not-valid {
+    border-color: #c94b4b !important;
+}
+
+.wpcf7-not-valid-tip {
+    display: block;
+    margin-top: 5px;
+    color: #c0392b;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* Response messages */
+
+.wpcf7 form .wpcf7-response-output {
+    margin: 10px 0 0;
+    padding: 15px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.wpcf7 form.sent .wpcf7-response-output {
+    border: 1px solid #9bc9a0;
+    background: #edf8ee;
+    color: #276738;
+}
+
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.failed .wpcf7-response-output {
+    border: 1px solid #e4aaaa;
+    background: #fff0f0;
+    color: #a52d2d;
+}
+
+/* Loading spinner */
+
+.wpcf7-spinner {
+    margin: 0 0 0 10px;
+}
+
+/* Acceptance checkbox */
+
+.wpcf7-acceptance label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.wpcf7-acceptance input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #765033;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .wpcf7 {
+        margin: 25px auto;
+    }
+
+    .wpcf7 form {
+        gap: 18px;
+    }
+
+    .wpcf7 input[type="text"],
+    .wpcf7 input[type="email"],
+    .wpcf7 input[type="tel"],
+    .wpcf7 input[type="url"],
+    .wpcf7 textarea,
+    .wpcf7 select {
+        padding: 13px 14px;
+        font-size: 16px;
+    }
+
+    .wpcf7 input[type="submit"] {
+        width: 100%;
+        min-height: 50px;
+    }
+}
+
+
+/* DRINK CARDS — INNER SPACING */
+
+.drink-card {
+    box-sizing: border-box;
+    overflow: hidden;
+    padding-bottom: 24px !important;
+}
+
+/* Card content spacing */
+.drink-card > .wp-block-post-title,
+.drink-card > .wp-block-post-excerpt,
+.drink-card > .wp-block-shortcode,
+.drink-card > .wp-block-buttons {
+    margin-left: 22px !important;
+    margin-right: 22px !important;
+}
+
+/* Title */
+.drink-card .wp-block-post-title {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+/* Description */
+.drink-card .wp-block-post-excerpt {
+    margin-top: 0;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+/* Drink details */
+.drink-card .wp-block-shortcode {
+    margin-top: 12px;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+.drink-card .wp-block-buttons {
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+/* Keep card content inside its borders */
+.drink-card > * {
+    box-sizing: border-box;
 }

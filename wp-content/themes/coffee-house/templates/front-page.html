@@ -1,35 +1,299 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
+<!-- wp:cover {"url":"https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=85","dimRatio":55,"overlayColor":"dark","isUserOverlayColor":true,"minHeight":620,"minHeightUnit":"px","align":"full","contentPosition":"center left","className":"coffee-hero","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull coffee-hero" style="min-height:620px">
 
-    <!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"100px","bottom":"100px"}}},"layout":{"type":"constrained"}} -->
-    <div class="wp-block-group alignwide" style="padding-top:100px;padding-bottom:100px">
+    <span aria-hidden="true" class="wp-block-cover__background has-dark-background-color has-background-dim-50 has-background-dim"></span>
 
-        <!-- wp:heading {"level":1,"textAlign":"center","fontSize":"xx-large"} -->
-        <h1 class="wp-block-heading has-text-align-center has-xx-large-font-size">Welcome to Coffee House</h1>
-        <!-- /wp:heading -->
+    <img class="wp-block-cover__image-background" alt="Freshly brewed coffee in a coffee shop" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=85" data-object-fit="cover"/>
 
-        <!-- wp:paragraph {"align":"center"} -->
-        <p class="has-text-align-center">Discover the taste of exceptional coffee.</p>
-        <!-- /wp:paragraph -->
+    <div class="wp-block-cover__inner-container">
 
-        <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-        <div class="wp-block-buttons">
+        <!-- wp:group {"className":"coffee-hero-content","layout":{"type":"constrained","contentSize":"700px"}} -->
+        <div class="wp-block-group coffee-hero-content">
 
-            <!-- wp:button -->
-            <div class="wp-block-button">
-                <a class="wp-block-button__link wp-element-button" href="/menu/">Explore Our Menu</a>
+            <!-- wp:paragraph {"textColor":"white","style":{"typography":{"fontSize":"14px","fontWeight":"700","letterSpacing":"3px","textTransform":"uppercase"}}} -->
+            <p class="has-white-color has-text-color" style="font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase">Welcome to Coffee House</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:heading {"level":1,"textColor":"white","style":{"typography":{"fontSize":"64px","fontWeight":"700","lineHeight":"1.1"}}} -->
+            <h1 class="wp-block-heading has-white-color has-text-color" style="font-size:64px;font-weight:700;line-height:1.1">Discover the Art of Great Coffee</h1>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"textColor":"white","style":{"typography":{"fontSize":"19px","lineHeight":"1.7"}}} -->
+            <p class="has-white-color has-text-color" style="font-size:19px;line-height:1.7">Enjoy carefully selected coffee beans, expertly prepared drinks and a cozy atmosphere made for your perfect coffee moment.</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:buttons -->
+            <div class="wp-block-buttons">
+
+                <!-- wp:button {"backgroundColor":"caramel","textColor":"dark","style":{"border":{"radius":"8px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"30px","right":"30px"}}}} -->
+                <div class="wp-block-button">
+                    <a class="wp-block-button__link has-dark-color has-caramel-background-color has-text-color has-background wp-element-button" href="/menu/" style="border-radius:8px;padding-top:16px;padding-right:30px;padding-bottom:16px;padding-left:30px">Explore Our Menu</a>
+                </div>
+                <!-- /wp:button -->
+
             </div>
-            <!-- /wp:button -->
+            <!-- /wp:buttons -->
 
         </div>
-        <!-- /wp:buttons -->
+        <!-- /wp:group -->
 
     </div>
-    <!-- /wp:group -->
+</div>
+<!-- /wp:cover -->
 
-</main>
+
+<!-- wp:group {"align":"full","className":"coffee-section coffee-favorites","style":{"spacing":{"padding":{"top":"90px","bottom":"90px","left":"25px","right":"25px"}}},"backgroundColor":"cream","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull coffee-section coffee-favorites has-cream-background-color has-background" style="padding-top:90px;padding-right:25px;padding-bottom:90px;padding-left:25px">
+
+    <!-- wp:paragraph {"align":"center","textColor":"coffee","style":{"typography":{"fontSize":"13px","fontWeight":"700","letterSpacing":"3px","textTransform":"uppercase"}}} -->
+    <p class="has-text-align-center has-coffee-color has-text-color" style="font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase">Our Selection</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontSize":"42px"}}} -->
+    <h2 class="wp-block-heading has-text-align-center" style="font-size:42px">Our Favorites</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"bottom":"45px"}},"typography":{"fontSize":"17px"}}} -->
+    <p class="has-text-align-center" style="margin-bottom:45px;font-size:17px">A few of our most loved coffee creations.</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"25px"}}}} -->
+    <div class="wp-block-columns">
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+
+            <!-- wp:group {"className":"coffee-drink-card","style":{"spacing":{"padding":{"top":"30px","bottom":"30px","left":"25px","right":"25px"}},"border":{"radius":"12px"}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group coffee-drink-card has-white-background-color has-background" style="border-radius:12px;padding-top:30px;padding-right:25px;padding-bottom:30px;padding-left:25px">
+
+                <!-- wp:heading {"textAlign":"center","level":3} -->
+                <h3 class="wp-block-heading has-text-align-center">Espresso</h3>
+                <!-- /wp:heading -->
+
+                <!-- wp:paragraph {"align":"center"} -->
+                <p class="has-text-align-center">Rich, intense and full of character. A perfect choice for true coffee lovers.</p>
+                <!-- /wp:paragraph -->
+
+                <!-- wp:paragraph {"align":"center","textColor":"coffee","style":{"typography":{"fontSize":"20px","fontWeight":"700"}}} -->
+                <p class="has-text-align-center has-coffee-color has-text-color" style="font-size:20px;font-weight:700">From ₴65</p>
+                <!-- /wp:paragraph -->
+
+            </div>
+            <!-- /wp:group -->
+
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+
+            <!-- wp:group {"className":"coffee-drink-card","style":{"spacing":{"padding":{"top":"30px","bottom":"30px","left":"25px","right":"25px"}},"border":{"radius":"12px"}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group coffee-drink-card has-white-background-color has-background" style="border-radius:12px;padding-top:30px;padding-right:25px;padding-bottom:30px;padding-left:25px">
+
+                <!-- wp:heading {"textAlign":"center","level":3} -->
+                <h3 class="wp-block-heading has-text-align-center">Cappuccino</h3>
+                <!-- /wp:heading -->
+
+                <!-- wp:paragraph {"align":"center"} -->
+                <p class="has-text-align-center">Smooth espresso with steamed milk and a delicate layer of milk foam.</p>
+                <!-- /wp:paragraph -->
+
+                <!-- wp:paragraph {"align":"center","textColor":"coffee","style":{"typography":{"fontSize":"20px","fontWeight":"700"}}} -->
+                <p class="has-text-align-center has-coffee-color has-text-color" style="font-size:20px;font-weight:700">From ₴85</p>
+                <!-- /wp:paragraph -->
+
+            </div>
+            <!-- /wp:group -->
+
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+
+            <!-- wp:group {"className":"coffee-drink-card","style":{"spacing":{"padding":{"top":"30px","bottom":"30px","left":"25px","right":"25px"}},"border":{"radius":"12px"}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group coffee-drink-card has-white-background-color has-background" style="border-radius:12px;padding-top:30px;padding-right:25px;padding-bottom:30px;padding-left:25px">
+
+                <!-- wp:heading {"textAlign":"center","level":3} -->
+                <h3 class="wp-block-heading has-text-align-center">Flat White</h3>
+                <!-- /wp:heading -->
+
+                <!-- wp:paragraph {"align":"center"} -->
+                <p class="has-text-align-center">A balanced combination of espresso and silky microfoam milk.</p>
+                <!-- /wp:paragraph -->
+
+                <!-- wp:paragraph {"align":"center","textColor":"coffee","style":{"typography":{"fontSize":"20px","fontWeight":"700"}}} -->
+                <p class="has-text-align-center has-coffee-color has-text-color" style="font-size:20px;font-weight:700">From ₴95</p>
+                <!-- /wp:paragraph -->
+
+            </div>
+            <!-- /wp:group -->
+
+        </div>
+        <!-- /wp:column -->
+
+    </div>
+    <!-- /wp:columns -->
+
+</div>
 <!-- /wp:group -->
+
+
+<!-- wp:group {"align":"full","className":"coffee-section coffee-about","style":{"spacing":{"padding":{"top":"100px","bottom":"100px","left":"25px","right":"25px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull coffee-section coffee-about" style="padding-top:100px;padding-right:25px;padding-bottom:100px;padding-left:25px">
+
+    <!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"70px"}}}} -->
+    <div class="wp-block-columns are-vertically-aligned-center">
+
+        <!-- wp:column {"verticalAlignment":"center"} -->
+        <div class="wp-block-column is-vertically-aligned-center">
+
+            <!-- wp:cover {"url":"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85","dimRatio":0,"minHeight":480,"minHeightUnit":"px","contentPosition":"center center","className":"coffee-about-image"} -->
+            <div class="wp-block-cover coffee-about-image" style="min-height:480px">
+
+                <img class="wp-block-cover__image-background" alt="Coffee cup and coffee beans" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85" data-object-fit="cover"/>
+
+                <span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span>
+
+                <div class="wp-block-cover__inner-container"></div>
+
+            </div>
+            <!-- /wp:cover -->
+
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column {"verticalAlignment":"center"} -->
+        <div class="wp-block-column is-vertically-aligned-center">
+
+            <!-- wp:paragraph {"textColor":"coffee","style":{"typography":{"fontSize":"13px","fontWeight":"700","letterSpacing":"3px","textTransform":"uppercase"}}} -->
+            <p class="has-coffee-color has-text-color" style="font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase">Our Story</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"42px","lineHeight":"1.2"}}} -->
+            <h2 class="wp-block-heading" style="font-size:42px;line-height:1.2">More Than Just a Cup of Coffee</h2>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"style":{"typography":{"fontSize":"17px","lineHeight":"1.8"}}} -->
+            <p style="font-size:17px;line-height:1.8">We believe great coffee brings people together. Every cup we serve is prepared with care, using carefully selected beans and a passion for quality.</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:paragraph {"style":{"typography":{"fontSize":"17px","lineHeight":"1.8"}}} -->
+            <p style="font-size:17px;line-height:1.8">Whether you need a morning boost or a quiet place to relax, Coffee House is here to make your day a little better.</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:buttons -->
+            <div class="wp-block-buttons">
+
+                <!-- wp:button {"backgroundColor":"coffee","textColor":"white","style":{"border":{"radius":"8px"}}} -->
+                <div class="wp-block-button">
+                    <a class="wp-block-button__link has-white-color has-coffee-background-color has-text-color has-background wp-element-button" href="/about/" style="border-radius:8px">Learn More About Us</a>
+                </div>
+                <!-- /wp:button -->
+
+            </div>
+            <!-- /wp:buttons -->
+
+        </div>
+        <!-- /wp:column -->
+
+    </div>
+    <!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+<!-- wp:group {"align":"full","className":"coffee-section coffee-benefits","style":{"spacing":{"padding":{"top":"85px","bottom":"85px","left":"25px","right":"25px"}}},"backgroundColor":"cream","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull coffee-section coffee-benefits has-cream-background-color has-background" style="padding-top:85px;padding-right:25px;padding-bottom:85px;padding-left:25px">
+
+    <!-- wp:paragraph {"align":"center","textColor":"coffee","style":{"typography":{"fontSize":"13px","fontWeight":"700","letterSpacing":"3px","textTransform":"uppercase"}}} -->
+    <p class="has-text-align-center has-coffee-color has-text-color" style="font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase">The Coffee House Difference</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontSize":"42px"}}} -->
+    <h2 class="wp-block-heading has-text-align-center" style="font-size:42px">Why Choose Us?</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"35px"},"margin":{"top":"45px"}}}} -->
+    <div class="wp-block-columns" style="margin-top:45px">
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+
+            <!-- wp:heading {"textAlign":"center","level":3} -->
+            <h3 class="wp-block-heading has-text-align-center">Quality Beans</h3>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"align":"center"} -->
+            <p class="has-text-align-center">We carefully select coffee beans to bring you rich flavor and consistent quality in every cup.</p>
+            <!-- /wp:paragraph -->
+
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+
+            <!-- wp:heading {"textAlign":"center","level":3} -->
+            <h3 class="wp-block-heading has-text-align-center">Expert Baristas</h3>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"align":"center"} -->
+            <p class="has-text-align-center">Our coffee is prepared by people who love what they do and pay attention to every detail.</p>
+            <!-- /wp:paragraph -->
+
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+
+            <!-- wp:heading {"textAlign":"center","level":3} -->
+            <h3 class="wp-block-heading has-text-align-center">Cozy Atmosphere</h3>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph {"align":"center"} -->
+            <p class="has-text-align-center">A welcoming place to meet friends, work, relax or simply enjoy your favorite coffee.</p>
+            <!-- /wp:paragraph -->
+
+        </div>
+        <!-- /wp:column -->
+
+    </div>
+    <!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+<!-- wp:group {"align":"full","className":"coffee-visit-section","style":{"spacing":{"padding":{"top":"90px","bottom":"90px","left":"25px","right":"25px"}}},"backgroundColor":"coffee","textColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull coffee-visit-section has-white-color has-coffee-background-color has-text-color has-background" style="padding-top:90px;padding-right:25px;padding-bottom:90px;padding-left:25px">
+
+    <!-- wp:heading {"textAlign":"center","level":2,"textColor":"white","style":{"typography":{"fontSize":"42px","lineHeight":"1.2"}}} -->
+    <h2 class="wp-block-heading has-text-align-center has-white-color has-text-color" style="font-size:42px;line-height:1.2">Your Next Favorite Coffee Is Waiting</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:paragraph {"align":"center","textColor":"white","style":{"typography":{"fontSize":"18px"}}} -->
+    <p class="has-text-align-center has-white-color has-text-color" style="font-size:18px">Visit Coffee House and make every coffee moment special.</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-buttons">
+
+        <!-- wp:button {"backgroundColor":"caramel","textColor":"dark","style":{"border":{"radius":"8px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"30px","right":"30px"}}}} -->
+        <div class="wp-block-button">
+            <a class="wp-block-button__link has-dark-color has-caramel-background-color has-text-color has-background wp-element-button" href="/contact/" style="border-radius:8px;padding-top:16px;padding-right:30px;padding-bottom:16px;padding-left:30px">Visit Us</a>
+        </div>
+        <!-- /wp:button -->
+
+    </div>
+    <!-- /wp:buttons -->
+
+</div>
+<!-- /wp:group -->
+
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

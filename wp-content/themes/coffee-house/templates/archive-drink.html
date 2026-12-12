@@ -1,0 +1,73 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"align":"full","className":"drink-archive","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull drink-archive">
+
+    <!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"70px","bottom":"30px"}}},"layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignwide" style="padding-top:70px;padding-bottom:30px">
+
+        <!-- wp:paragraph {"align":"center","style":{"typography":{"textTransform":"uppercase","letterSpacing":"3px","fontSize":"13px"}},"textColor":"coffee"} -->
+        <p class="has-text-align-center has-coffee-color has-text-color" style="font-size:13px;letter-spacing:3px;text-transform:uppercase">Our Menu</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:heading {"textAlign":"center","level":1,"style":{"typography":{"fontSize":"48px"}}} -->
+        <h1 class="wp-block-heading has-text-align-center" style="font-size:48px">Our Coffee & Drinks</h1>
+        <!-- /wp:heading -->
+
+        <!-- wp:paragraph {"align":"center","style":{"spacing":{"margin":{"top":"16px","bottom":"40px"}}}} -->
+        <p class="has-text-align-center" style="margin-top:16px;margin-bottom:40px">Discover your new favorite drink, freshly prepared by our baristas.</p>
+        <!-- /wp:paragraph -->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:shortcode -->
+    [coffee_house_drink_filters]
+    <!-- /wp:shortcode -->
+
+    <!-- wp:query {"align":"wide","query":{"inherit":true},"displayLayout":{"type":"flex","columns":3}} -->
+    <div class="wp-block-query alignwide">
+
+        <!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+
+            <!-- wp:group {"className":"drink-card","style":{"spacing":{"padding":{"top":"0","bottom":"20px","left":"0","right":"0"}},"border":{"radius":"12px","width":"1px","color":"#e8ded2"}},"layout":{"type":"default"}} -->
+            <div class="wp-block-group drink-card" style="border-color:#e8ded2;border-width:1px;border-radius:12px;padding-top:0;padding-right:0;padding-bottom:20px;padding-left:0">
+
+                <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3","style":{"border":{"radius":{"topLeft":"12px","topRight":"12px"}}}} /-->
+
+                <!-- wp:post-title {"level":2,"isLink":true,"style":{"typography":{"fontSize":"22px"}}} /-->
+
+                <!-- wp:post-excerpt {"moreText":"Read more","excerptLength":16} /-->
+
+                <!-- wp:shortcode -->
+                [coffee_house_drink_details]
+                <!-- /wp:shortcode -->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:post-template -->
+
+        <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"50px","bottom":"50px"}}}} -->
+
+            <!-- wp:query-pagination-previous {"label":"Previous"} /-->
+
+            <!-- wp:query-pagination-numbers /-->
+
+            <!-- wp:query-pagination-next {"label":"Next"} /-->
+
+        <!-- /wp:query-pagination -->
+
+        <!-- wp:query-no-results -->
+            <!-- wp:paragraph {"align":"center"} -->
+            <p class="has-text-align-center">No drinks found. Please check back later.</p>
+            <!-- /wp:paragraph -->
+        <!-- /wp:query-no-results -->
+
+    </div>
+    <!-- /wp:query -->
+
+</div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

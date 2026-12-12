@@ -1,0 +1,63 @@
+<!-- wp:template-part {"slug":"header","theme":"coffee-house","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"coffee-house-search-page","layout":{"type":"constrained"}} -->
+<main class="wp-block-group coffee-house-search-page">
+
+    <!-- wp:heading {"level":1} -->
+    <h1 class="wp-block-heading">Search Results</h1>
+    <!-- /wp:heading -->
+
+    <!-- wp:query-title {"type":"search","showPrefix":true,"level":2} /-->
+
+    <!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search our website...","buttonText":"Search","buttonUseIcon":false} /-->
+
+    <!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"any","order":"desc","orderBy":"date","inherit":true},"layout":{"type":"default"}} -->
+
+        <!-- wp:post-template {"layout":{"type":"grid","columnCount":2}} -->
+
+            <!-- wp:group {"className":"coffee-house-search-card","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group coffee-house-search-card">
+
+                <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3","width":"100%"} /-->
+
+                <!-- wp:post-title {"isLink":true,"level":3} /-->
+
+                <!-- wp:post-date /-->
+
+                <!-- wp:post-excerpt {"moreText":"Read More"} /-->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:post-template -->
+
+        <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+
+            <!-- wp:query-pagination-previous {"label":"Previous"} /-->
+
+            <!-- wp:query-pagination-numbers /-->
+
+            <!-- wp:query-pagination-next {"label":"Next"} /-->
+
+        <!-- /wp:query-pagination -->
+
+        <!-- wp:query-no-results -->
+
+            <!-- wp:heading {"level":2} -->
+            <h2 class="wp-block-heading">Nothing Found</h2>
+            <!-- /wp:heading -->
+
+            <!-- wp:paragraph -->
+            <p>Sorry, we couldn't find anything matching your search. Please try another search term.</p>
+            <!-- /wp:paragraph -->
+
+            <!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Try another search...","buttonText":"Search"} /-->
+
+        <!-- /wp:query-no-results -->
+
+    <!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"coffee-house","tagName":"footer"} /-->
