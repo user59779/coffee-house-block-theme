@@ -1,16 +1,55 @@
-# Ignore WordPress installation
+# Ignore everything by default
 /*
 
-# Keep project files
+# Allow Git configuration
 !.gitignore
+
+# Allow README
 !README.md
 
-# Keep DDEV configuration
+# Allow DDEV configuration
 !.ddev/
+.ddev/*
 !.ddev/config.yaml
 
-# Keep custom WordPress theme
+# Allow wp-content
 !wp-content/
+wp-content/*
+
+# Allow our custom themes
 !wp-content/themes/
+wp-content/themes/*
 !wp-content/themes/coffee-house/
 !wp-content/themes/coffee-house/**
+
+# Allow our custom plugins
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/coffee-house-core/
+!wp-content/plugins/coffee-house-core/**
+
+# Never commit WordPress uploads
+wp-content/uploads/
+
+# Never commit WordPress configuration
+wp-config.php
+wp-config-local.php
+
+# Database dumps and backups
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/

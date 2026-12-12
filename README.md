@@ -1,60 +1,40 @@
 # Coffee House
 
-Custom WordPress Block Theme for a coffee shop website.
+A custom WordPress block theme for a coffee shop.
+
+## About
+
+Coffee House is a portfolio project built with WordPress.
+
+The project demonstrates custom WordPress block theme development
+using Gutenberg, the Site Editor and modern WordPress APIs.
 
 ## Technologies
 
 - WordPress
 - PHP
+- MySQL / MariaDB
 - Gutenberg
-- Full Site Editing
+- WordPress Block Theme API
+- theme.json
 - HTML
 - CSS
 - JavaScript
-- DDEV
 - Docker
+- DDEV
 
 ## Features
 
-- Custom Block Theme
-- Full Site Editing
-- Gutenberg
-- Custom Templates
-- Template Parts
-- Block Patterns
-- Responsive Design
+- Custom WordPress block theme
+- Gutenberg Site Editor support
+- Custom templates and template parts
+- Responsive design
 
-## Local Development
+## Project Structure
 
-### Requirements
-
-- Docker
-- DDEV
-
-### Installation
-
-Clone repository:
-
-git clone YOUR_REPOSITORY_URL
-
-cd coffee-shop-wordpress
-
-Start DDEV:
-
-ddev start
-
-Download WordPress:
-
-ddev wp core download --locale=uk
-
-Complete WordPress installation:
-
-ddev launch
-
-Activate theme:
-
-ddev wp theme activate coffee-house
-
-## Screenshots
-
-Coming soon.
+```text
+wp-content/
+├── themes/
+│   └── coffee-house/
+└── plugins/
+    └── coffee-house-core/
